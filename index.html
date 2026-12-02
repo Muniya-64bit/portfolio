@@ -218,7 +218,7 @@ p:last-child{margin-bottom:0}
   border:1px solid var(--line);border-radius:4px;background:var(--panel);
   box-shadow:0 0 0 4px var(--accent-soft);
 }
-.avatar{object-fit:cover;display:block}
+.avatar{object-fit:cover;display:block;border-radius:50%}
 .monogram{
   display:none;align-items:center;justify-content:center;
   font-family:var(--mono);font-size:29px;font-weight:700;
@@ -596,23 +596,52 @@ footer a:hover{color:var(--accent)}
 
       <article class="card">
         <div class="card-head">
-          <h3>Event Ticketing &amp; Management System</h3>
+          <h3>SafeWeb-MAS <span class="mono">(final year project, ongoing)</span></h3>
+          <a class="repo" href="https://github.com/Heuristic-LabsFYP/SafeWeb-MAS" target="_blank" rel="noopener">github ↗</a>
         </div>
-        <p class="tags">Go / Kafka / Redis / Kubernetes / microservices</p>
+        <p class="tags">Python / Pydantic / llama.cpp / pytest</p>
         <ul>
-          <li>Designed and built the <strong>Order and Ticketing microservice</strong> inside a large-scale microservices ticketing platform.</li>
-          <li>Wrote services in Go with asynchronous, event-driven communication over Kafka.</li>
-          <li>Used Redis for real-time seat state to prevent overbooking under contention.</li>
-          <li>Contributed to architecture planning for scale, with containerized Kubernetes deployments.</li>
+          <li>Research project on a safe, skill-evolving multi-agent system that stops autonomous LLM web agents from learning and repeating unsafe actions.</li>
+          <li>Agents learn reusable skills from past web tasks, and every skill is safety-checked before it is stored or reused.</li>
         </ul>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <h3>Financial Investment Advisor</h3>
+          <h3>Zero-Knowledge Identity Verification Engine</h3>
+          <a class="repo" href="https://github.com/ashanuk/zk" target="_blank" rel="noopener">github ↗</a>
         </div>
-        <p class="tags">FastAPI / PostgreSQL / React / ML</p>
+        <p class="tags">Rust / WebAssembly / axum / React / Capacitor · exhibited at Techno 2026</p>
         <ul>
+          <li>Privacy-preserving identity system that lets users prove facts such as “age ≥ 18” without revealing the underlying data, using BBS+ signatures and Bulletproofs.</li>
+          <li>Proofs are generated on the phone and verified offline by scanning QR codes — no internet needed.</li>
+          <li>Core cryptography written in Rust and compiled to WebAssembly, shared by an axum verifier server and a React/Capacitor mobile app.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Evently — Event Ticketing Platform</h3>
+          <a class="repo" href="https://github.com/Evently-Event-Management" target="_blank" rel="noopener">github ↗</a>
+        </div>
+        <p class="tags">Go / Kafka / Redis / Kubernetes / microservices</p>
+        <ul>
+          <li>Designed and built the <strong>Order and Ticketing microservice</strong> inside a large-scale microservices ticketing platform.</li>
+          <li>Wrote services in Go with asynchronous, event-driven communication over Kafka.</li>
+          <li>Used Redis for real-time seat state to prevent double-booking under concurrent purchases.</li>
+          <li>Ran the services on Kubernetes, so each microservice can be deployed and scaled on its own.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Intelligent Advisor — Personal Finance &amp; Investment</h3>
+          <a class="repo" href="https://github.com/orgs/Intelligent-Advisor-Sem-4/repositories" target="_blank" rel="noopener">github ↗</a>
+        </div>
+        <p class="tags">Next.js / FastAPI / PostgreSQL / TensorFlow / Gemini / GitHub Actions</p>
+        <ul>
+          <li>Team-built AI assistant with a finance-only LLM chatbot and LLM agents that categorise spending, analyse budgets and suggest saving actions.</li>
+          <li>Forecasts stock prices 7 days ahead with a TensorFlow model, and scores stock risk from news sentiment, ESG, quantitative and anomaly signals.</li>
           <li>Built the core backend services in FastAPI with PostgreSQL for user and financial data.</li>
           <li>Ran project planning, team coordination and delivery as project manager for Group J.</li>
           <li>Coordinated sub-teams on ML stock prediction, NLP budgeting and portfolio optimization.</li>
